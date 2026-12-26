@@ -1,16 +1,13 @@
-## Hi there 👋
+# Howdy, I'm CarrieCastillo1999 🍃
 
-<!--
-**CarrieCastillo1999/CarrieCastillo1999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Shipping things that work. Frontend engineer.
 
-Here are some ideas to get you started:
+Hey all! Exploring distributed systems. Mostly Python & Django. Big on piano. Speaks Hungarian. 📝
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Spoken languages:** Learning Indonesian
+
+**Right now:** Building a small CLI tool; Exploring self-hosting.
+
+**Quick intro:** Frontend engineer · Lua.
+
+Always happy to talk shop.
